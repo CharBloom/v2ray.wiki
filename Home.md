@@ -1,8 +1,8 @@
-Welcome to the v2ray wiki!
-安装 V2Ray
+# 安装 V2Ray
 输入下面命令回车，你可以复制过去，然后在 Xshell 界面按 Shift + Insert 即可粘贴，不能按 Ctrl + V 的。。
 
 bash <(curl -s -L https://git.io/v2ray.sh)
+
 如果提示 curl: command not found ，那是因为你的 VPS 没装 Curl
 ubuntu/debian 系统安装 Curl 方法: apt-get update -y && apt-get install curl -y
 centos 系统安装 Curl 方法: yum update -y && yum install curl -y
@@ -116,9 +116,3 @@ V2Ray 多用户
 
 查看配置 / 修改配置 / 端口 / 传输协议…… ？
 请看上面的快速管理。。。或者直接输入 v2ray 回车，找到你想要执行的功能。
-
-哪个传输协议好？
-心中无杂念，用 TCP
-ISP 常作怪，用 动态端口
-小鸡速度不好，用 mKCP
-处子之身，用 WS + TLS
